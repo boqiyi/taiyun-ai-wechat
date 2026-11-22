@@ -1,0 +1,23 @@
+{
+  "name": "bpy-wechat-bridge",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.3.14",
+  "scripts": {
+    "test": "bun test tests",
+    "typecheck": "tsc --noEmit --skipLibCheck --module esnext --moduleResolution bundler --target es2022 --allowImportingTsExtensions --esModuleInterop --types bun scripts/wechat_bridge.ts tests/wechat_bridge.test.ts tests/layout.test.ts tests/connection.test.ts tests/save-boundary.test.ts tests/analytics-metrics.test.ts"
+  },
+  "dependencies": {
+    "@jsquash/webp": "1.5.0",
+    "baoyu-chrome-cdp": "0.1.1",
+    "baoyu-md": "0.1.1",
+    "jimp": "1.6.0",
+    "cheerio": "1.2.0",
+    "juice": "11.0.1"
+  },
+  "devDependencies": {
+    "happy-dom": "20.8.4",
+    "@types/bun": "1.3.14",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "publish_list": [
+    { "publish_info": "{\"sent_info\":{\"time\":1793433600},\"appmsg_info\":[{\"appmsgid\":1234,\"itemidx\":1,\"content_url\":\"https://mp.weixin.qq.com/s?__biz=fixture&mid=1234&idx=1\",\"title\":\"桥接测试\",\"read_num\":123,\"like_num\":45,\"old_like_num\":6}],\"msg_id\":1234}" }
+  ],
+  "total_count": 1
+}

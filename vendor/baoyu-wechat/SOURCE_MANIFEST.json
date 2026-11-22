@@ -1,0 +1,120 @@
+{
+  "repository": "https://github.com/JimLiu/baoyu-skills",
+  "commit": "1567581c26ec29f4216c6e6835415bf30343b0e3",
+  "license": "MIT",
+  "closure": "Only listed scripts and their pinned npm dependencies; no full repository checkout. Source main entrypoints removed; source imports do not launch browsers. No Telegram or other notification implementation retained.",
+  "files": [
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/cdp.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/cdp.ts",
+      "upstream_sha256": "41a8050224f7dc458f1e7bad6758ec39d1d9b09aeabe0767032a34e4d29880d5",
+      "upstream_git_blob_sha1": "a13d4159508a1205b252fe6c2f26009d02f0ee34",
+      "local_path": "vendor/baoyu-wechat/cdp.ts",
+      "local_sha256": "ca173fed2501ead8a5050bfe18bbb16fccf6ce518e36b9641c05bedb6f911cb2",
+      "local_changes": "Retain CDP/Edge helpers; remove AutomationControlled evasion flag; propagate Runtime.evaluate exceptions."
+    },
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/wechat-article.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/wechat-article.ts",
+      "upstream_sha256": "7720b52ddd4b8ac8f4a9860c3c2ee4bde8e053f65c06bb21f17300adc703b48e",
+      "upstream_git_blob_sha1": "ddf2a6a4c8fd0ad72efdfe2a42104747f2f7f6cf",
+      "local_path": "vendor/baoyu-wechat/wechat-article.ts",
+      "local_sha256": "6992641323318e5d609a8664236cab9251085c7ee3bfcf5e82ea9a387160bfdd",
+      "local_changes": "Library-only HTML publishing on caller-owned session; removed Telegram, global config, CLI and unused clipboard/markdown paths; honor submit; durable pre-save hook; missing placeholders/images are fatal; reject existing ID; return new ID; bridge independently rereads draft content. Added separate existing-draft update, editor snapshot and body replacement; creation helper still refuses overwrite. Computed style snapshots include the real painted ancestor backdrop for transparent editor descendants.; 2026-11-02 staged reusable connection diagnostics/deadline, URL-bound six metrics and same-ID ordered-image verification.; 2026-11-03 native CDP input for visible ProseMirror/legacy title; visible title snapshot evidence; shared native placeholder uploads with loaded WeChat asset checks for creation and same-ID content updates. Visibility requires positive rendered width and height; zero-height textarea is never evidence of a visible title. Live native title input verified: backing textarea may append harmless trailing spaces; compare trimmed boundary whitespace while retaining visible-title and stored-title evidence.; Local-fixture-only single-placeholder repair checks; live repair disabled pending atomic concurrency and uploaded-byte provenance. Image load verification scrolls images into view without altering persisted image attributes."
+    },
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/md-to-wechat.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/md-to-wechat.ts",
+      "upstream_sha256": "3fca3dbb02a7fe097668369481c8ed2ad2e634129a5defacb90eea18f7915fa4",
+      "upstream_git_blob_sha1": "55a71c2ac5481868b1e946e7e163aeae989db0ef",
+      "local_path": "vendor/baoyu-wechat/md-to-wechat.ts",
+      "local_sha256": "d4e7488588c88a46c1006ea1d694ce1f8b715f068073640bd564b365426f5e54",
+      "local_changes": "Adapt renderer to local root CSS via #nice and mdnice wrappers (.content, table-container, li>section); retain figcaption; strip renderer style tags; resolve rendered image paths and decode fully; upstream image conversion; ordered placeholders; only system temp files; no Mermaid browser/cache or remote assets. Uses official baoyu-md CJS runtime API with a narrow public contract declaration to avoid broken published source type tree; no renderer stub. Added validated per-article layout sidecar and effective style digest, default HTML compatibility, and scoped renderer child cleanup.; 2026-11-03 first image is cover: remove only its auto caption matching alt, preserving body captions and natural figure flow."
+    },
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/wechat-image-loader.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/wechat-image-loader.ts",
+      "upstream_sha256": "aed7a2699378b85e1eece4317f5e06e7b890e0843e8ff3d4ed26f8e18c8b613b",
+      "upstream_git_blob_sha1": "ba2dd6970a01e2acd2e11ff39ab755f6cd72e94c",
+      "local_path": "vendor/baoyu-wechat/wechat-image-loader.ts",
+      "local_sha256": "aed7a2699378b85e1eece4317f5e06e7b890e0843e8ff3d4ed26f8e18c8b613b",
+      "local_changes": "Unmodified upstream file; bridge passes validated local paths only."
+    },
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/wechat-image-processor.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/wechat-image-processor.ts",
+      "upstream_sha256": "7a93a031d080c95845810df571f7810c6c5758e39f461ea2f2ae8be635e688ff",
+      "upstream_git_blob_sha1": "3f8c8f402e18d3fb25f43538a8a28d3419b6c62f",
+      "local_path": "vendor/baoyu-wechat/wechat-image-processor.ts",
+      "local_sha256": "a2837ed0b5b099b4e78bfc9dfa0ac35ed40587218f03a0b255ecbeb366eca20e",
+      "local_changes": "Resolve WebP WASM through installed package; export full decoder; use ArrayBuffer decode and compatible types."
+    },
+    {
+      "source_path": "skills/baoyu-post-to-wechat/scripts/copy-to-clipboard.ts",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-post-to-wechat/scripts/copy-to-clipboard.ts",
+      "upstream_sha256": "78ea870589127501c6b1c42291dc70f76c8d97e850d564ae4a47e3041cf901f2",
+      "upstream_git_blob_sha1": "4b5830957e5f11099425d9d8e4d97b88b6080cbd",
+      "local_path": "vendor/baoyu-wechat/copy-to-clipboard.ts",
+      "local_sha256": "5a9827a7d76eb804a6ee912974829e56696012998c051d0047d05c9f1bb401d6",
+      "local_changes": "Import-safe exports, installed WASM lookup, bounded hidden native spawn, explicit UTF8 reads, proper CF_HTML byte offsets for Chinese/emoji. Writes CF_HTML as UTF8 MemoryStream to native HTML Format to avoid Windows Forms ANSI conversion."
+    },
+    {
+      "local_path": "vendor/baoyu-wechat/browser.ts",
+      "local_sha256": "e2f5a2d5fddf8adc66d3d27e15f2b6671fbdbe0b19c983ba64065c3872d886f8",
+      "local_changes": "Locally authored adapter; protocol facts referenced below; no external implementation copied. Verify wx.commonData.data.nick_name against configured/default 苔云AI before account reads and save; expose actual account identity. Source-backed backend list/CSV then public-page fallback. Added flat real draft schema, semantic CAS and explicit formatting-only update with original image reuse, metadata and computed-style readback.; 2026-11-02 staged reusable connection diagnostics/deadline, URL-bound six metrics and same-ID ordered-image verification.; 2026-11-03 same-ID content update mode with unchanged legacy CAS, visible/stored title evidence, protected settings and ordered uploaded-asset verification. Wake dedicated backend page before asynchronous reads (live hidden-page fetch suspension reproduced and recovered). 2026-11-03 live same-ID content revision verified; explicit pre-save recovery binds validated image bytes/placeholder order, preserves link targets and src/data-src consistency, rejects failed-snapshot whitelisting and once-saved replay; external anchor downgrade only permits body-color fallback.; Local-fixture-only single-placeholder repair checks; live repair disabled pending atomic concurrency and uploaded-byte provenance. Public packaging removes the fixed account default."
+    },
+    {
+      "local_path": "vendor/baoyu-wechat/analytics.ts",
+      "local_sha256": "852da91190741d63f2e8315f4db2b7feeb255b15887311d3f0ec8d1207e0e148",
+      "local_changes": "Locally authored adapter; protocol facts referenced below; no external implementation copied.; 2026-11-02 staged reusable connection diagnostics/deadline, URL-bound six metrics and same-ID ordered-image verification."
+    },
+    {
+      "source_path": "LICENSE",
+      "upstream_sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7",
+      "local_path": "licenses/baoyu-wechat-MIT",
+      "local_sha256": "601839401f6ce68b7a8aec0f7ba247ab8ef0848113378220bec4b2615cc84ee7",
+      "local_changes": "MIT license retained."
+    },
+    {
+      "local_path": "vendor/baoyu-wechat/baoyu-md.d.ts",
+      "local_sha256": "ed347efdefd715b75a6e0ddbcabb71e3b458188ba408eb38fdf77f5413b1063b",
+      "local_changes": "Locally authored consumer declarations for two inspected public baoyu-md APIs; runtime uses original package official CJS export. No runtime stub or module replacement."
+    },
+    {
+      "local_path": "vendor/baoyu-wechat/layout.ts",
+      "local_sha256": "35d255c8b7e121f869574690110a57dbed1500413b482aa9634ac4b8bd377ce1",
+      "local_changes": "Locally authored typed layout whitelist, stable style digest and CSS compilation. No external implementation copied."
+    },
+    {
+      "source_path": null,
+      "source_url": null,
+      "local_path": "vendor/baoyu-wechat/connection.ts",
+      "local_sha256": "e3d573db2af858bcacd9ed704370061ad3ae105d933ad07d281e90489586504a",
+      "local_changes": "Locally authored persistent dedicated/CDP connection with profile/process identity and cancellable transport."
+    },
+    {
+      "source_path": null,
+      "source_url": null,
+      "local_path": "vendor/baoyu-wechat/diagnostics.ts",
+      "local_sha256": "cdc31a69171b95a8bb035fd78f62cf319427007ee3a203fb830588caa4844d62",
+      "local_changes": "Locally authored shared deadline, redacted stage snapshots and progress channel."
+    }
+  ],
+  "schema_references": [
+    {
+      "url": "https://github.com/AlphaHinex/go-toolkit/blob/965ae9e442428d1814c5bab0b15f11dc20dff686/wechat-mp/wechat-mp.go",
+      "source_sha256": "114b0953c03384669ac1b115a35cd0c3c53435e9a04f6a5cfb3fa20075edfed9",
+      "facts": "getPageData/parsePageData; appmsgpublish HTML publish_page.publish_list[].publish_info JSON; sent_info.time publication time; appmsg_info appmsgid/content_url/itemidx/read_num readers/old_like_num likes/like_num look. Independently implemented protocol reader; no code or notification paths copied."
+    },
+    {
+      "url": "https://greasyfork.org/zh-CN/scripts/382683-微信公众平台-数据助手/code",
+      "facts": "Author source lines around var msurl: GET /misc/appmsganalysis?action=report&begin_date&end_date&type=daily&download=1&source=99999999 with current session param. Endpoint facts only; no implementation copied. Same author source documents window.wx.commonData.data.nick_name and current session param; used for strict expected-account verification."
+    },
+    {
+      "url": "https://github.com/johnnywalkerzhu/wxmonitor/blob/0af694816e95539b5867eaf405390449e14b55fb/wxmonitor.py",
+      "source_sha256": "dd1c4a5c58c5e5b4ecd3450d9827c44fac5914bbfbb0355ed06102d39f283b87",
+      "facts": "URL_KEYS and CORE_METRICS: 内容url/内容URL/内容链接/link/content_url; 阅读人数; 阅读后关注人数; 阅读完成率. Bridge uses a stricter subset: unique URL identity, explicit request window, no generic 新增关注 or 推荐 mapping. No implementation copied."
+    }
+  ],
+  "unverified": "All schema compatibility is source-based and locally simulated; no real account login, read or draft creation performed."
+}

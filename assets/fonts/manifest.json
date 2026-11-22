@@ -1,0 +1,44 @@
+{
+  "purpose": "Project-local cover typography. These are original font files, not generated lettering.",
+  "fonts": [
+    {
+      "file": "SmileySans-Oblique.ttf",
+      "family": "Smiley Sans Oblique",
+      "version": "2.0.1",
+      "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4",
+      "source": "https://github.com/atelier-anchor/smiley-sans/releases/download/v2.0.1/smiley-sans-v2.0.1.zip",
+      "license": "LICENSE-SmileySans.txt",
+      "use": "Condensed, slanted display type for the conversational cover"
+    },
+    {
+      "file": "SourceHanSerifSC-Heavy.otf",
+      "family": "Source Han Serif SC Heavy",
+      "version": "2.003",
+      "sha256": "d033af54f96530476faed924ab5d5e9e6ef0833495670fd57bab9a7758398048",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/release/OTF/SimplifiedChinese/SourceHanSerifSC-Heavy.otf",
+      "license": "LICENSE-SourceHanSerif.txt",
+      "use": "Hard serif for the serious, argumentative cover"
+    },
+    {
+      "file": "NotoSansSC-Bold.otf",
+      "family": "Noto Sans SC",
+      "version": "2.002",
+      "sha256": "d1961be1161ea1be08496c920862d06ea5c23a757628f4fd69368de1d9f51bed",
+      "source": "C:/Windows/Fonts/Noto Sans SC Bold (TrueType).otf (copied local file; not a fresh upstream download)",
+      "license": "LICENSE-NotoSans.txt",
+      "license_source": "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+      "use": "Heavy, legible sans for annotations and the contrasting cover"
+    },
+    {
+      "file": "LXGWMarkerGothic-Regular.ttf",
+      "family": "LXGW Marker Gothic",
+      "version": "1.003",
+      "sha256": "9a1e46379442856b9fc64de1d9bd4120903780990e28d99fd6415cadee78a47d",
+      "source": "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.003/LxgwMarkerGothic-v1.003.zip",
+      "archive_path": "LxgwMarkerGothic-v1.003/fonts/ttf/LXGWMarkerGothic-Regular.ttf",
+      "license": "LICENSE-LXGWMarkerGothic.txt",
+      "license_source": "LxgwMarkerGothic-v1.003/OFL.txt in the same official release archive",
+      "use": "Marker-like display lettering for an occasional structural keyword; not a default body or every-cover typeface"
+    }
+  ]
+}

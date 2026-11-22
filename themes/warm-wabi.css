@@ -1,0 +1,145 @@
+/* 暖白聊天：正文易读，标题与引用保留温度。粘贴到 mdnice 自定义 CSS。 */
+#nice {
+  color: #39362f;
+  background: #fffcf6;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
+  letter-spacing: 0;
+  padding: 0 16px;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-align: left;
+}
+#nice p {
+  color: #39362f;
+  font-size: 16px;
+  line-height: 1.85;
+  font-weight: 400;
+  padding: 0;
+  margin: 0 0 18px;
+  text-align: left;
+}
+#nice h1, #nice h2, #nice h3, #nice h4, #nice h5, #nice h6 {
+  color: #302e28;
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  font-weight: 700;
+  padding: 0;
+  letter-spacing: 0;
+  text-align: left;
+}
+#nice h1 { font-size: 24px; line-height: 1.35; margin: 24px 0 28px; }
+#nice h2 { font-size: 21px; line-height: 1.4; margin: 32px 0 14px; padding-bottom: 8px; border-bottom: 1px solid #ded7c9; }
+#nice h3 { font-size: 18px; line-height: 1.45; margin: 24px 0 12px; color: #716347; }
+#nice h4, #nice h5, #nice h6 { font-size: 16px; line-height: 1.5; margin: 24px 0 12px; }
+#nice h1 .content, #nice h2 .content, #nice h3 .content, #nice h4 .content, #nice h5 .content, #nice h6 .content {
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  background: transparent;
+  padding: 0;
+  border: 0;
+}
+#nice a {
+  color: #806037;
+  font-weight: 400;
+  text-decoration: underline;
+  border-bottom: 0;
+  overflow-wrap: anywhere;
+}
+#nice strong { color: #51442c; font-weight: 700; }
+#nice em { color: inherit; }
+#nice blockquote, #nice .multiquote-1, #nice .multiquote-2, #nice .multiquote-3 {
+  margin: 24px 0;
+  padding: 12px 14px;
+  color: #686153;
+  background: #f3eee3;
+  border-left: 3px solid #b5a27b;
+  border-right: 0;
+}
+#nice blockquote p, #nice .multiquote-1 p, #nice .multiquote-2 p, #nice .multiquote-3 p {
+  color: #686153;
+  font-size: 16px;
+  line-height: 1.85;
+  padding: 0;
+  margin: 0 0 10px;
+}
+#nice blockquote p:last-child { margin-bottom: 0; }
+#nice ul, #nice ol { padding: 0 0 0 24px; margin: 0 0 18px; color: #39362f; }
+#nice li { padding: 0; margin: 0 0 8px; }
+#nice li section, #nice li p {
+  color: #39362f;
+  font-size: 16px;
+  line-height: 1.85;
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+#nice li ul, #nice li ol { margin: 8px 0 0; }
+#nice code, #nice p code, #nice li code {
+  color: #745d38;
+  background: #f0eadf;
+  font-family: Consolas, "SFMono-Regular", "Liberation Mono", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 2px 4px;
+  border-radius: 3px;
+  overflow-wrap: break-word;
+}
+#nice pre {
+  margin: 24px 0;
+  padding: 14px;
+  max-width: 100%;
+  overflow-x: auto;
+  color: #403d35;
+  background: #f1ede5;
+  border: 1px solid #e4ddcf;
+  border-radius: 5px;
+}
+#nice pre code {
+  display: block;
+  padding: 0;
+  margin: 0;
+  color: #403d35;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+#nice pre code span { font-size: inherit; line-height: inherit; }
+#nice .table-container { max-width: 100%; overflow-x: auto; margin: 24px 0; }
+#nice table { display: table; width: 100%; margin: 0; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+#nice table tr th, #nice table tr td {
+  min-width: 80px;
+  padding: 8px 10px;
+  border: 1px solid #ddd5c6;
+  color: #39362f;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+#nice table tr th { color: #51442c; background: #f0eadf; font-weight: 700; }
+#nice table tr:nth-child(even) td { background: #f7f3eb; }
+#nice figure { display: block; max-width: 100%; padding: 0; margin: 24px 0 8px; }
+#nice figure a { display: block; border: 0; text-decoration: none; }
+#nice img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 3px; }
+#nice figcaption, #nice figure a + figcaption {
+  display: block;
+  position: static;
+  width: 100%;
+  padding: 0;
+  margin: 8px 0 0;
+  color: #746b5d;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  z-index: auto;
+}
+#nice hr { width: 28%; margin: 32px auto; border: 0; border-top: 1px solid #d9d0c0; }

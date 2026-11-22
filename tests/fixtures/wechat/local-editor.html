@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Local-only bridge acceptance</title>
+<div class="rich_media_content"><div class="ProseMirror" contenteditable="true"><p>本地模拟正文</p></div></div>
+<div id="js_editor_insertimage"><input type="file" accept="image/*"></div>
+<div id="js_submit"><button>保存</button></div>
+<script>
+  document.querySelector('input').addEventListener('change', e => {
+    const img = document.createElement('img'); img.src = URL.createObjectURL(e.target.files[0]);
+    document.querySelector('.ProseMirror').appendChild(img);
+  });
+  document.querySelector('button').onclick = () => { history.replaceState({}, '', location.pathname + '?appmsgid=local-42'); };
+</script>

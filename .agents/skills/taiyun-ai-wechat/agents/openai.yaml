@@ -1,0 +1,7 @@
+interface:
+  display_name: "苔云AI公众号写作"
+  short_description: "手动完成苔云AI研究写作、独立审稿与草稿归档"
+  default_prompt: "使用 $taiyun-ai-wechat 完成研究写作、独立审稿、配图与本地归档，经授权后可保存到指定公众号的草稿箱。"
+
+policy:
+  allow_implicit_invocation: false

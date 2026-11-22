@@ -1,0 +1,8 @@
+{
+  "account_name":"测试公众号",
+  "latest": {
+    "latest_confirmed":true,
+    "article":{"id":"1234_1","title":"桥接测试","url":"https://mp.weixin.qq.com/s?__biz=fixture&mid=1234&idx=1","published_at":"2026-10-31T08:00:00.000Z","content":"本地模拟的最近已发布文章正文"},
+    "metrics":[{"label":"readers","value":123,"scope":"article","article_id":"1234_1","window":{"start":"2026-10-31","end":"2026-11-01"},"source":"fixture:backend_read_num"}]
+  }
+}

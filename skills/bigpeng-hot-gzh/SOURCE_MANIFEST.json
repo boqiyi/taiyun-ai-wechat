@@ -1,0 +1,77 @@
+{
+  "repository": "https://github.com/BigPengSays/bigpeng-hot-gzh",
+  "commit": "8967879bbd59bfacfeb2d66214f095dc92b6f6bc",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 BigPeng",
+  "integrated_at": "2026-11-04",
+  "scope": "title-only Path A; local pinned instructions, no runtime upstream update",
+  "upstream_verification": "UTF-8 bytes matched all 5 Git blob SHA-1 values from the pinned recursive Git tree before adaptation. upstream_sha256 records those verified bytes.",
+  "excluded": [
+    "references/topic-templates.md",
+    "README.md",
+    "examples/prompts.md",
+    "assets/author-wechat.png",
+    "assets/author-wechat-v2.png",
+    ".gitignore"
+  ],
+  "files": [
+    {
+      "upstream_git_blob": "609f4402b53ef7c65c7c4716396e2b18cbe74cff",
+      "upstream_sha256": "320a374b3f5d23f6126865f74f2e68837a9771558a44b0c5bbdaf10a49c2100b",
+      "upstream_path": "SKILL.md",
+      "source_url": "https://github.com/BigPengSays/bigpeng-hot-gzh/blob/8967879bbd59bfacfeb2d66214f095dc92b6f6bc/SKILL.md",
+      "local_path": "SKILL.md",
+      "local_sha256": "df30e02aa41163bde4d6b0f22d275b48482e4bc2a7f7ff877087ec8bd9d5b649",
+      "local_changes": [
+        "仅保留已有选题的路径A，移除路径B和上游正文交接等待。",
+        "候选固定6条内部自动首选；先补查缺项，证据不足时调整公式覆盖。",
+        "增加真实经历、成稿兑现、主流程完整humanizer与独立复审衔接。"
+      ]
+    },
+    {
+      "upstream_git_blob": "f476dfacdf0e8e74798973dce79f14212e6acfb7",
+      "upstream_sha256": "04cd8adae5f33f496a085df39af578546f7ea6c5152297b28b7c0b8b495d87c2",
+      "upstream_path": "references/title-formulas.md",
+      "source_url": "https://github.com/BigPengSays/bigpeng-hot-gzh/blob/8967879bbd59bfacfeb2d66214f095dc92b6f6bc/references/title-formulas.md",
+      "local_path": "references/title-formulas.md",
+      "local_sha256": "c19499544dcd6507e8dca2d6bffa585751772591460f89e3ccc131279ff6c90f",
+      "local_changes": [
+        "保留全部7种公式、原公式结构和示例。",
+        "适配公式覆盖、真实亲历、公开数字及同一读者决策；保留长度、第一人称和口语建议。",
+        "超长变体计入6条；补充成稿兑现与公开信息先补查边界。"
+      ]
+    },
+    {
+      "upstream_git_blob": "2ad33239b1b857f97599e5db42fded40c2546c7f",
+      "upstream_sha256": "19102cefc0dd3c4f469a6026f3c48e55b61b1c9f25291ead5a30c36bc1526e12",
+      "upstream_path": "references/title-corpus.md",
+      "source_url": "https://github.com/BigPengSays/bigpeng-hot-gzh/blob/8967879bbd59bfacfeb2d66214f095dc92b6f6bc/references/title-corpus.md",
+      "local_path": "references/title-corpus.md",
+      "local_sha256": "19102cefc0dd3c4f469a6026f3c48e55b61b1c9f25291ead5a30c36bc1526e12",
+      "local_changes": []
+    },
+    {
+      "upstream_git_blob": "8dae52b284d6999d1fc830776df955fd83a28bac",
+      "upstream_sha256": "e22ec541ee97edca0f7603e08ec6f18bdc57f3bef4d176ab68f197af2f29166c",
+      "upstream_path": "references/qa-checklist.md",
+      "source_url": "https://github.com/BigPengSays/bigpeng-hot-gzh/blob/8967879bbd59bfacfeb2d66214f095dc92b6f6bc/references/qa-checklist.md",
+      "local_path": "references/qa-checklist.md",
+      "local_sha256": "887bae07945f21b9535552be3a33427f75797212a7e6564797fa4ee203bfc2d0",
+      "local_changes": [
+        "移除路径B检查，适配6条内部候选与自动首选。",
+        "增加事实归属、补查后公式调整、兑现位置及主流程审查衔接。",
+        "前16/24字只作为内部预览，不宣称微信固定截断长度。",
+        "将候选、成稿兑现、语言编辑后复审分阶段检查，未到阶段标待核。"
+      ]
+    },
+    {
+      "upstream_git_blob": "ed11320ae860a87712b0280be8258a4b2d342a31",
+      "upstream_sha256": "ff2abb2bab84a85cce4b8a6e671a248f1fa176f04d45c7f5a31f5fe0bec87353",
+      "upstream_path": "LICENSE",
+      "source_url": "https://github.com/BigPengSays/bigpeng-hot-gzh/blob/8967879bbd59bfacfeb2d66214f095dc92b6f6bc/LICENSE",
+      "local_path": "LICENSE",
+      "local_sha256": "ff2abb2bab84a85cce4b8a6e671a248f1fa176f04d45c7f5a31f5fe0bec87353",
+      "local_changes": []
+    }
+  ]
+}
